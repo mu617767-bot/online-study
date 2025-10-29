@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnPro - Online Learning Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    LearnPro
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                </ul>
+                
+                <div class="auth-buttons">
+                    <a href="#" class="btn btn-outline">Login</a>
+                    <a href="#" class="btn btn-primary">Sign Up</a>
+                </div>
+                
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Master In-Demand Skills with Online Courses</h1>
+                    <p>Learn web development, mobile app creation, iOS programming, and language courses with our expert-led online platform. Start your journey today!</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#courses" class="btn btn-primary">
+                            <i class="fas fa-play-circle"></i>
+                            Explore Courses
+                        </a>
+                        <a href="#features" class="btn btn-outline">
+                            <i class="fas fa-info-circle"></i>
+                            How It Works
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Online Learning">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section categories" id="categories">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Learning Categories</h2>
+                <p>Choose from our wide range of course categories designed to help you master new skills</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card" data-category="web">
+                    <div class="category-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Learn HTML, CSS, JavaScript, React, Node.js and more to build modern websites and web applications.</p>
+                </div>
+                
+                <div class="category-card" data-category="app">
+                    <div class="category-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>App Development</h3>
+                    <p>Master Android, Flutter, React Native and other frameworks to create powerful mobile applications.</p>
+                </div>
+                
+                
+                <div class="category-card" data-category="ios">
+                    <div class="category-icon">
+                        <i class="fab fa-apple"></i>
+                    </div>
+                    <h3>iOS Development</h3>
+                    <p>Learn Swift, SwiftUI, and iOS frameworks to build applications for iPhone, iPad, and Apple devices.</p>
+                </div>
+                
+                <div class="category-card" data-category="language">
+                    <div class="category-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>Language Courses</h3>
+                    <p>Improve your language skills with courses in English, Spanish, French, German, and many more.</p>
+                </div>
+            </div>
+        </div>
+
+        
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section courses" id="courses">
+        <div class="container">
+            <div class="section-title">
+                <h2>Popular Courses</h2>
+                <p>Browse our most popular courses and start your learning journey today</p>
+            </div>
+            
+            <div class="course-filters">
+                <button class="filter-btn active" data-filter="all">All Courses</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="app">App Development</button>
+                <button class="filter-btn" data-filter="ios">iOS Development</button>
+                <button class="filter-btn" data-filter="language">Language</button>
+            </div>
+            
+            <div class="courses-grid">
+                <!-- Web Development Courses -->
+                <div class="course-card visible" data-category="web">
+                    <div class="course-img">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category">Web Development</span>
+                        <h3>Complete HTML5 & CSS3 Mastery</h3>
+                        <p>Learn modern HTML5 and CSS3 to build responsive websites from scratch.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 24 hours</span>
+                            <span><i class="far fa-user"></i> Beginner</span>
+                        </div>
+                        <div class="course-price">$49.99</div>
+                    </div>
+                </div>
+                
+                <div class="course-card visible" data-category="web">
+                    <div class="course-img">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category">Web Development</span>
+                        <h3>JavaScript Fundamentals to Advanced</h3>
+                        <p>Master JavaScript from basics to advanced concepts and modern ES6+ features.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 36 hours</span>
+                            <span><i class="far fa-user"></i> Intermediate</span>
+                        </div>
+                        <div class="course-price">$69.99</div>
+                    </div>
+                </div>
+                
+                <!-- App Development Courses -->
+                <div class="course-card visible" data-category="app">
+                    <div class="course-img">
+                        <i class="fab fa-android"></i>
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category">App Development</span>
+                        <h3>Android App Development with Kotlin</h3>
+                        <p>Build modern Android applications using Kotlin and Android Studio.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 42 hours</span>
+                            <span><i class="far fa-user"></i> Intermediate</span>
+                        </div>
+                        <div class="course-price">$79.99</div>
+                    </div>
+                </div>
+                
+                <div class="course-card visible" data-category="app">
+                    <div class="course-img">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category">App Development</span>
+                        <h3>React Native Mobile App Development</h3>
+                        <p>Create cross-platform mobile apps using React Native framework.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 38 hours</span>
+                            <span><i class="far fa-user"></i> Intermediate</span>
+                        </div>
+                        <div class="course-price">$74.99</div>
+                    </div>
+                </div>
+                
+                <!-- iOS Development Courses -->
+                <div class="course-card visible" data-category="ios">
+                    <div class="course-img">
+                        <i class="fab fa-swift"></i>
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category">iOS Development</span>
+                        <h3>iOS Development with Swift</h3>
+                        <p>Learn to build iOS applications using Swift programming language.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 40 hours</span>
+                            <span><i class="far fa-user"></i> Intermediate</span>
+                        </div>
+                        <div class="course-price">$89.99</div>
+                    </div>
+                </div>
+                
+                <div class="course-card visible" data-category="ios">
+                    <div class="course-img">
+                        <i class="fas fa-mobile"></i>
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category">iOS Development</span>
+                        <h3>SwiftUI for iOS App Development</h3>
+                        <p>Create beautiful iOS interfaces with SwiftUI framework.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 32 hours</span>
+                            <span><i class="far fa-user"></i> Intermediate</span>
+                        </div>
+                        <div class="course-price">$84.99</div>
+                    </div>
+                </div>
+                
+                <!-- Language Courses -->
+                <div class="course-card visible" data-category="language">
+                    <div class="course-img">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category">Language</span>
+                        <h3>English for Beginners</h3>
+                        <p>Start your English learning journey with our comprehensive beginner course.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 50 hours</span>
+                            <span><i class="far fa-user"></i> Beginner</span>
+                        </div>
+                        <div class="course-price">$39.99</div>
+                    </div>
+                </div>
+                
+                <div class="course-card visible" data-category="language">
+                    <div class="course-img">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <div class="course-content">
+                        <span class="course-category">Language</span>
+                        <h3>Business Spanish</h3>
+                        <p>Learn Spanish specifically for business and professional contexts.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 45 hours</span>
+                            <span><i class="far fa-user"></i> Intermediate</span>
+                        </div>
+                        <div class="course-price">$59.99</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose LearnPro?</h2>
+                <p>Discover what makes our platform the best choice for your online learning journey</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Hands-On Projects</h3>
+                    <p>Apply what you learn with real-world projects and build a portfolio that showcases your skills.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from industry professionals with years of experience in their respective fields.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <h3>Lifetime Access</h3>
+                    <p>Get lifetime access to all course materials, including future updates and additions.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Learn Anywhere</h3>
+                    <p>Access courses on any device - desktop, tablet, or mobile - and learn at your own pace.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certification</h3>
+                    <p>Earn certificates of completion to showcase your new skills to employers and colleagues.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Community Support</h3>
+                    <p>Join our community of learners to get help, share ideas, and network with peers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Students Say</h2>
+                <p>Hear from our students about their learning experience with LearnPro</p>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-track">
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"The web development courses at LearnPro completely transformed my career. I went from knowing nothing about coding to landing a job as a front-end developer in just 6 months! The hands-on projects were especially helpful."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="author-info">
+                                    <h4>Sarah Johnson</h4>
+                                    <p>Web Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"The iOS development course was exactly what I needed to launch my first app on the App Store. The instructors were knowledgeable and the projects were challenging yet achievable. I'm now working as a freelance iOS developer."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="author-info">
+                                    <h4>Michael Chen</h4>
+                                    <p>iOS Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"I've tried several language learning platforms, but LearnPro's approach with practical conversations and cultural context made all the difference. My Spanish improved dramatically in just 3 months of consistent practice!"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="author-info">
+                                    <h4>Emily Rodriguez</h4>
+                                    <p>Language Student</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-nav">
+                    <div class="slider-dot active" data-slide="0"></div>
+                    <div class="slider-dot" data-slide="1"></div>
+                    <div class="slider-dot" data-slide="2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Start Your Learning Journey Today</h2>
+            <p>Join thousands of students who have transformed their careers with our online courses</p>
+            <a href="#" class="btn btn-primary">
+                <i class="fas fa-rocket"></i>
+                Get Started Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>LearnPro</h3>
+                    <p>Your premier destination for online learning in web development, app creation, iOS programming, and language courses.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">App Development</a></li>
+                        <li><a href="#">iOS Development</a></li>
+                        <li><a href="#">Language Courses</a></li>
+                        <li><a href="#">All Courses</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Learning Street, Edu City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@learnpro.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 LearnPro. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--accent);"></i> for online learners</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
